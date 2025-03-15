@@ -12,7 +12,7 @@ import RPi.GPIO as GPIO
 state_queue = queue.Queue()
 
 # Set initial volume
-os.system(f"amixer -q -M sset Speaker {100}%")
+os.system(f"amixer -q -M sset Speaker {80}%")
 
 # UART Setup
 ser = serial.Serial('/dev/ttyAMA0', baudrate=9600, timeout=1)
